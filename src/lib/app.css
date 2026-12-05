@@ -277,6 +277,14 @@ button:not(:where(.cell-container, .pixel-icon-button, .pixel-icon-control, [dat
 	&:hover:not(:disabled) {
 		background: transparent;
 		filter: brightness(1.1);
+
+		@media (hover: hover) {
+			&:not(:where(.gallery-arrow, .mirror-switch, .text-selector, .stepper button)) {
+				/* Pixel corner brackets sit in the frame's cutouts without moving it. */
+				background: var(--pixel-corner-frame);
+				background-origin: border-box;
+			}
+		}
 	}
 
 	&:active:not(:disabled) {
@@ -322,15 +330,6 @@ button.pixel-icon-button:hover:not(:disabled),
 button.pixel-icon-control:hover:not(:disabled) {
 	background: transparent;
 	filter: brightness(1.15);
-}
-
-@media (hover: hover) {
-	button.primary:hover:not(:disabled),
-	.button.primary:hover {
-		/* Pixel corner brackets sit in the frame's cutouts without moving it. */
-		background: var(--pixel-corner-frame);
-		background-origin: border-box;
-	}
 }
 
 :focus-visible {

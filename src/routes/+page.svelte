@@ -113,7 +113,7 @@
 		margin: 0 0 var(--site-gap-large);
 	}
 	:global(#battlefields) {
-		padding-block: 104px;
+		padding-block: 104px 0;
 	}
 	.key-numbers {
 		text-align: center;
@@ -151,7 +151,7 @@
 	}
 	@media (max-width: 640px) {
 		:global(#battlefields) {
-			padding-block: 48px 64px;
+			padding-block: 48px 0;
 		}
 		.counters strong img {
 			height: 40px;
